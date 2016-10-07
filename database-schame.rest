@@ -1,12 +1,6 @@
 Restmode Database Schema
 ========================
 
-
-.. image:: src/images/restmode.png
-
-The NIAM diagram of restmode database.
-
-
 table : customer
 ----------------
 
