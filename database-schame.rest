@@ -2,7 +2,7 @@ Restmode Database Schema
 ========================
 
 
-.. image:: restmode.png
+.. image:: src/images/restmode.png
 
 The NIAM diagram of restmode database.
 
